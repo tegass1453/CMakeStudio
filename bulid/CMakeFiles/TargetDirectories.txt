@@ -1,0 +1,3 @@
+D:/CMakeStudio/bulid/CMakeFiles/app.dir
+D:/CMakeStudio/bulid/CMakeFiles/edit_cache.dir
+D:/CMakeStudio/bulid/CMakeFiles/rebuild_cache.dir
